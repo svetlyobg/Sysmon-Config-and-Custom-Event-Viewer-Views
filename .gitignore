@@ -1,0 +1,21 @@
+# Generated SysmonView databases and exported event logs
+SysmonViewDB
+*.evtx
+eventlog.xml
+*.pcap
+*.pcapng
+*.log
+
+# Third-party binaries that should not be committed
+Sysmon.exe
+Sysmon64.exe
+Sysmon64a.exe
+Eula.txt
+other/SysmonView/64/
+other/SysmonView/32/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
